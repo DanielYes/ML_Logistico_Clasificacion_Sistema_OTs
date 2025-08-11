@@ -1,4 +1,4 @@
-# ML_Logistico_Clasificacion_Sistema_OTs
+# Predicción de Sistemas a partir de Descripciones de Órdenes de Trabajo usando Regresión Logística
 
 Este proyecto de Machine Learning tiene como objetivo predecir el sistema al que pertenece una orden de trabajo (OT) a partir de su descripción, utilizando un modelo de regresión logística.
 
